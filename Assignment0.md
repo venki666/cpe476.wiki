@@ -100,7 +100,7 @@ my_catkin_ws/
             └── hello_world_node.cpp [created]
 ```
 You should have a similar architecture in your file browser as follows.
-![](./image/image0.png)
+![image0](https://user-images.githubusercontent.com/5742488/189503368-2e265dff-8561-4da9-86da-615592092d02.png)
 
 Now you are ready to compile the ROS package by catkin tools using the following command.
 
@@ -130,4 +130,6 @@ rosrun hello_world hello_world_node
 By running the node, you should be able to observe the following results in your terminal.
 
 [ INFO] [1475573239.386991148]: Hello, world!
+
+![image1](https://user-images.githubusercontent.com/5742488/189503356-c7c15245-7031-41ac-9805-77be2d6cfd8a.png)
 
